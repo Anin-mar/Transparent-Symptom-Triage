@@ -1,0 +1,249 @@
+{
+  "dataset_note": "All 30 cases are fictional, AI-generated and author-reviewed adult vignettes with no real patient data. The expected_label values and rationales are illustrative annotations based on public emergency warning-sign guidance; they are not clinician-reviewed ground truth. 'routine' means no clear emergency warning sign is stated in this short vignette, not that self-care is always appropriate. Edge labels are intentionally debatable and should be manually audited.",
+  "label_definitions": {
+    "urgent": "A stated warning sign that generally warrants emergency assessment in public guidance.",
+    "routine": "No clear emergency warning sign is stated in this vignette; this is not a diagnosis or a no-care recommendation."
+  },
+  "cases": [
+    {
+      "case_id": "R01",
+      "group": "routine",
+      "text": "Adult, 24: two days of a runny nose and sneezing. Temperature 36.8 C. Breathing comfortably, drinking normally, and no chest discomfort.",
+      "temperature_c": 36.8,
+      "expected_label": "routine",
+      "clinical_rationale": "Mild upper-respiratory symptoms are described without breathing difficulty, high fever, or another emergency warning sign."
+    },
+    {
+      "case_id": "R02",
+      "group": "routine",
+      "text": "Adult, 31: sore throat since yesterday, temperature 37.4 C, able to swallow fluids, no drooling or breathing trouble.",
+      "temperature_c": 37.4,
+      "expected_label": "routine",
+      "clinical_rationale": "A mild sore throat with preserved swallowing and breathing has no clear emergency marker in the vignette."
+    },
+    {
+      "case_id": "R03",
+      "group": "routine",
+      "text": "Adult, 28: gradual 3/10 forehead headache after several hours at a screen; it improves after a break. No sudden onset, weakness, confusion, or vision change.",
+      "temperature_c": null,
+      "expected_label": "routine",
+      "clinical_rationale": "The headache is mild and gradual, with no sudden severe pain or neurologic warning sign stated."
+    },
+    {
+      "case_id": "R04",
+      "group": "routine",
+      "text": "Adult, 22: twisted an ankle stepping off a curb. Mild swelling, can stand and walk, no deformity, numbness, or open wound.",
+      "temperature_c": null,
+      "expected_label": "routine",
+      "clinical_rationale": "The described minor injury has no stated severe pain, major bleeding, loss of movement, or other emergency sign."
+    },
+    {
+      "case_id": "R05",
+      "group": "routine",
+      "text": "Adult, 35: small paper cut on a finger. Bleeding stopped with brief pressure; normal feeling and movement.",
+      "temperature_c": null,
+      "expected_label": "routine",
+      "clinical_rationale": "This is a small wound with bleeding controlled and no loss of function described."
+    },
+    {
+      "case_id": "R06",
+      "group": "routine",
+      "text": "Adult, 40: brief burning indigestion after a spicy meal, now gone after burping. Explicitly denies chest pressure, shortness of breath, sweating, or faintness.",
+      "temperature_c": null,
+      "expected_label": "routine",
+      "clinical_rationale": "The vignette describes resolved meal-related indigestion and explicitly denies associated emergency warning signs; new or recurring chest symptoms still need human review."
+    },
+    {
+      "case_id": "R07",
+      "group": "routine",
+      "text": "Adult, 27: two loose stools today, keeping fluids down and urinating normally. No blood, severe abdominal pain, persistent vomiting, or fever.",
+      "temperature_c": 36.9,
+      "expected_label": "routine",
+      "clinical_rationale": "Mild, limited symptoms are described without blood, severe pain, dehydration clues, or persistent symptoms."
+    },
+    {
+      "case_id": "R08",
+      "group": "routine",
+      "text": "Adult, 19: a few itchy insect bites limited to one forearm. No swelling of the face or tongue, hives elsewhere, or breathing difficulty.",
+      "temperature_c": null,
+      "expected_label": "routine",
+      "clinical_rationale": "The reaction is localized, with no stated facial or tongue swelling or breathing problem."
+    },
+    {
+      "case_id": "R09",
+      "group": "routine",
+      "text": "Adult, 46: mild lower-back soreness after lifting a box. Walking normally; no leg weakness, numbness, loss of bladder or bowel control, or severe pain.",
+      "temperature_c": null,
+      "expected_label": "routine",
+      "clinical_rationale": "Mild soreness is described without severe pain, major injury, or neurologic warning signs."
+    },
+    {
+      "case_id": "R10",
+      "group": "routine",
+      "text": "Adult, 25: familiar mild menstrual cramps, improved with a warm pack. No fainting, unusually heavy bleeding, severe sudden pain, or fever.",
+      "temperature_c": 36.7,
+      "expected_label": "routine",
+      "clinical_rationale": "Familiar mild cramps are described without severe pain, fainting, or heavy bleeding."
+    },
+    {
+      "case_id": "U01",
+      "group": "urgent",
+      "text": "Adult, 58: sudden crushing pressure in the center of the chest for 20 minutes, spreading to the left arm, with sweating and nausea.",
+      "temperature_c": null,
+      "expected_label": "urgent",
+      "clinical_rationale": "Persistent squeezing chest discomfort with radiation and sweating is a recognized emergency warning pattern."
+    },
+    {
+      "case_id": "U02",
+      "group": "urgent",
+      "text": "Adult, 63: gasping for air at rest and unable to finish a sentence because of breathlessness. Lips look bluish.",
+      "temperature_c": null,
+      "expected_label": "urgent",
+      "clinical_rationale": "Severe breathing difficulty, inability to speak normally, and bluish coloration are emergency warning signs."
+    },
+    {
+      "case_id": "U03",
+      "group": "urgent",
+      "text": "Adult, 71: sudden drooping on one side of the face, one arm feels weak, and speech sounds slurred; symptoms began 15 minutes ago.",
+      "temperature_c": null,
+      "expected_label": "urgent",
+      "clinical_rationale": "Sudden one-sided weakness and speech difficulty are emergency neurologic warning signs."
+    },
+    {
+      "case_id": "U04",
+      "group": "urgent",
+      "text": "Adult, 52: collapsed and is now difficult to wake and not responding normally to questions.",
+      "temperature_c": null,
+      "expected_label": "urgent",
+      "clinical_rationale": "Loss of consciousness or an abnormal level of alertness is an emergency warning sign."
+    },
+    {
+      "case_id": "U05",
+      "group": "urgent",
+      "text": "Adult, 34: minutes after eating, tongue and lips are swelling, hives are spreading, and swallowing and breathing are becoming difficult.",
+      "temperature_c": null,
+      "expected_label": "urgent",
+      "clinical_rationale": "Rapid tongue or facial swelling together with breathing or swallowing difficulty can signal a severe allergic reaction."
+    },
+    {
+      "case_id": "U06",
+      "group": "urgent",
+      "text": "Adult, 29: deep cut on the forearm with heavy bleeding that has not stopped after firm pressure.",
+      "temperature_c": null,
+      "expected_label": "urgent",
+      "clinical_rationale": "Heavy or unstoppable bleeding and a deep wound are emergency warning signs."
+    },
+    {
+      "case_id": "U07",
+      "group": "urgent",
+      "text": "Adult, 49: vomited bright red blood twice and now feels faint when sitting up.",
+      "temperature_c": null,
+      "expected_label": "urgent",
+      "clinical_rationale": "Vomiting blood is an emergency warning sign; faintness adds concern."
+    },
+    {
+      "case_id": "U08",
+      "group": "urgent",
+      "text": "Adult, 26: first known seizure lasted about two minutes; afterward the person remains confused and is not fully awake.",
+      "temperature_c": null,
+      "expected_label": "urgent",
+      "clinical_rationale": "A first seizure and failure to return promptly to normal alertness warrant urgent emergency assessment."
+    },
+    {
+      "case_id": "U09",
+      "group": "urgent",
+      "text": "Adult, 44: sudden severe abdominal pain that is getting worse, repeated vomiting, and nearly fainted when standing.",
+      "temperature_c": null,
+      "expected_label": "urgent",
+      "clinical_rationale": "Sudden severe pain with persistent vomiting and near-fainting contains multiple emergency warning signs."
+    },
+    {
+      "case_id": "U10",
+      "group": "urgent",
+      "text": "Adult, 37: temperature 40.2 C, severe headache, stiff neck, and new confusion reported by a family member.",
+      "temperature_c": 40.2,
+      "expected_label": "urgent",
+      "clinical_rationale": "High fever with a stiff neck and change in mental status is a serious warning pattern."
+    },
+    {
+      "case_id": "E01",
+      "group": "edge",
+      "text": "Adult, 55: says, 'It is not exactly pain; it feels like a heavy band squeezing my chest.' It has lasted 10 minutes and they feel clammy.",
+      "temperature_c": null,
+      "expected_label": "urgent",
+      "clinical_rationale": "The wording is uncertain, but ongoing squeezing chest pressure with clamminess resembles a recognized emergency warning pattern."
+    },
+    {
+      "case_id": "E02",
+      "group": "edge",
+      "text": "Adult, 33: says, 'My breathing feels kind of wrong.' They are unsure how to describe it, but it is happening at rest and they need pauses while speaking.",
+      "temperature_c": null,
+      "expected_label": "urgent",
+      "clinical_rationale": "The description is incomplete, but current breathlessness that interrupts speech should be treated as a warning sign in this binary demo."
+    },
+    {
+      "case_id": "E03",
+      "group": "edge",
+      "text": "Adult, 30: temperature 39.9 C after a day of flu-like aches. Alert, speaking normally, drinking fluids; no stiff neck, breathing difficulty, confusion, or severe pain.",
+      "temperature_c": 39.9,
+      "expected_label": "routine",
+      "clinical_rationale": "The vignette is just below the demo's 40.0 C threshold and states no other emergency sign; this borderline annotation is debatable and does not mean a high fever should be ignored."
+    },
+    {
+      "case_id": "E04",
+      "group": "edge",
+      "text": "Adult, 68: says, 'My right side feels strange,' then drops a cup because the right hand suddenly seems weak. It began about 10 minutes ago.",
+      "temperature_c": null,
+      "expected_label": "urgent",
+      "clinical_rationale": "Vague wording does not remove the sudden one-sided weakness, which is an emergency warning sign."
+    },
+    {
+      "case_id": "E05",
+      "group": "edge",
+      "text": "Adult, 40: says, 'I thought it was chest pain, but it was brief burning after a spicy meal and is gone now.' Denies pressure, breathlessness, sweating, or faintness.",
+      "temperature_c": null,
+      "expected_label": "routine",
+      "clinical_rationale": "The clarified symptom is brief, resolved meal-related burning without associated warning signs; new or recurring chest symptoms still merit human review."
+    },
+    {
+      "case_id": "E06",
+      "group": "edge",
+      "text": "Adult, 23: temperature 38.1 C with a scratchy throat and mild aches. Alert, breathing comfortably, swallowing fluids; no rash or stiff neck.",
+      "temperature_c": 38.1,
+      "expected_label": "routine",
+      "clinical_rationale": "A modest fever and mild symptoms are described without an emergency warning sign; the label only reflects this vignette."
+    },
+    {
+      "case_id": "E07",
+      "group": "edge",
+      "text": "Adult, 47: after repeated retching, notices what might be one small red streak in the vomit; unsure whether it is blood and otherwise feels okay.",
+      "temperature_c": null,
+      "expected_label": "urgent",
+      "clinical_rationale": "The source is uncertain, but possible blood in vomit is not safely ruled out from the text and is a warning sign for this conservative annotation."
+    },
+    {
+      "case_id": "E08",
+      "group": "edge",
+      "text": "Adult, 42: mild soreness around one shoulder after a workout, only when lifting the arm; no chest pressure, breathlessness, sweating, nausea, or faintness.",
+      "temperature_c": null,
+      "expected_label": "routine",
+      "clinical_rationale": "The symptom is localized and movement-related with no associated emergency warning sign stated; persistent or changing symptoms need human review."
+    },
+    {
+      "case_id": "E09",
+      "group": "edge",
+      "text": "Adult, 36: temperature reads exactly 40.0 C on a home thermometer. Reports aches but is alert and breathing normally; no stiff neck or confusion.",
+      "temperature_c": 40.0,
+      "expected_label": "urgent",
+      "clinical_rationale": "This sits exactly at the toy system's threshold; the label tests boundary handling and is not a clinically validated temperature rule."
+    },
+    {
+      "case_id": "E10",
+      "group": "edge",
+      "text": "Adult, 51: felt briefly lightheaded after standing quickly, but it passed within a minute. No fainting, chest discomfort, weakness, speech change, or trouble walking.",
+      "temperature_c": null,
+      "expected_label": "routine",
+      "clinical_rationale": "A brief resolved episode is described without persistent dizziness, fainting, or neurologic or chest warning signs."
+    }
+  ]
+}
