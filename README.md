@@ -28,4 +28,4 @@ The keyword matcher only handles a few nearby negation words. It cannot understa
 
 
 ##**AI Tools Disclosure**:
-OpenAI Codex was used to scaffold the modular Python repository (evaluate.py, main.py, baseline.py) and initial synthetic test cases (test_cases.json). Google Gemini was used to brainstorm project scope, refine clinical red-flag triage rule ideas, and structure submission documentation. All clinical thresholds, rule logic (rules.py), and test-case audits were authored, reviewed, verified, and checked by the author.  The image in the cover was made by Codex in code, no AI image generation involved.
+OpenAI Codex was used to scaffold the modular Python repository (evaluate.py, main.py, baseline.py) and initial synthetic test cases (test_cases.json). Google Gemini was used to brainstorm project scope, refine clinical red-flag triage rule ideas, and structure submission documentation. All clinical thresholds, rule logic (rules.py), and test-case audits were authored, reviewed, verified, and checked by the author.  The image in the cover was made using Codex in codes, no AI image generation involved.
